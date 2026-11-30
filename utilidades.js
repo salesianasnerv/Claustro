@@ -7,7 +7,7 @@
   - descripcion: una frase corta.
   - url:         dirección completa (https://...).
   - icono:       uno de estos: pastoral, estrella, sol, corazon, wc, calendario,
-                 documento, personas, reloj, libro, grafica, reserva, carpeta, correo, enlace, aula,
+                 documento, personas, reloj, libro, regalo, grafica, reserva, carpeta, correo, enlace, aula,
                  incidencia.
   - etiqueta:    (opcional) texto pequeño, p. ej. "Nuevo".
                  Para poner varias: ["ESO", "Bachillerato"].
@@ -92,7 +92,7 @@ window.PORTAL = {
   pastoral: [
     {
       titulo: "Pastoral | General",
-      descripcion: "Lema, Buenos días, Bocadillo Solidario y otras propuestas de Pastoral.",
+      descripcion: "Lema, Buenos días, Bocadillo Solidario, Adviento y otras propuestas de Pastoral.",
       url: "https://pastoral-claustro.vercel.app/",
       icono: "pastoral",
     },
@@ -113,6 +113,19 @@ window.PORTAL = {
       descripcion: "Recuento del Bocadillo solidario para tutores y responsables de Pastoral.",
       url: "https://pastoral-bocadillo.vercel.app/",
       icono: "corazon",
+    },
+    {
+      titulo: "Adviento 2026",
+      descripcion: "Campaña «Presente»: Buenos días de todas las etapas, celebraciones y el símbolo de la caja de regalo.",
+      url: "https://pastoral-adviento.vercel.app/",
+      icono: "regalo",
+    },
+    {
+      titulo: "Angelito Burlón",
+      descripcion: "El cuento ilustrado, el vídeo y los proyectos de Adviento para Infantil, 1.º a 3.º de Primaria y familias.",
+      url: "https://angelito-burlon.vercel.app/",
+      icono: "libro",
+      etiqueta: ["Infantil", "Primaria"],
     },
   ],
 
